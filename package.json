@@ -27,12 +27,12 @@
     "@types/react-dom": "^19.2.0",
     "esbuild": "^0.28.2",
     "eslint": "^9.39.4",
-    "eslint-plugin-obsidianmd": "^0.4.2",
+    "eslint-plugin-obsidianmd": "^0.6.0",
     "globals": "^17.6.0",
     "obsidian": "1.14.4",
     "prettier": "^3.6.0",
     "typescript": "^5.8.3",
-    "typescript-eslint": "^8.59.1",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^4.1.12"
   }
 }
